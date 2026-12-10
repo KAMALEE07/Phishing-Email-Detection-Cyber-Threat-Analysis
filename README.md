@@ -19,6 +19,17 @@ The dataset files are available here:
 - Scikit-learn
 
 ### Run the Project
+## Project Overview
+
+Phishing Email Detection & Cyber Threat Analysis is a Python-based machine learning project designed to identify phishing emails and distinguish them from safe emails.
+
+The project involves data cleaning, preprocessing, exploratory data analysis (EDA), model training, and performance evaluation. It also includes a new email prediction feature that classifies an email as Safe or Phishing.
+
+**Objective:**
+- Identify phishing emails accurately.
+- Analyze email patterns and cyber threats.
+- Build a machine learning classification model.
+- Predict whether newly entered emails are safe or phishing.
 
 1. Download the dataset.
 2. Open the project notebook in Jupyter Notebook.
